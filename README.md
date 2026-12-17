@@ -4,7 +4,7 @@
 
 **Comparative orthologous clustering reveals conserved protein families and lineage-specific gene family evolution across seven dipteran species**
 
-Author: Ahmet Efe Koseoglu
+Author: Ahmet Efe Köseoğlu
 
 ## Data availability
 
